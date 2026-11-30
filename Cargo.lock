@@ -172,9 +172,9 @@ checksum = "e4eba85ea1d0a966a983acd07deee566e67395d2d96b6fb39e62b5a833f1eb0b"
 
 [[package]]
 name = "include_gif"
-version = "1.3.2"
+version = "1.3.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ea4eb136482331643291b2e5a41246e3df97d86076cda428dd0b65098a6309be"
+checksum = "b0b0ce2157f86279347129f2938cf8711dc1cc333d431d0645c77dc1765015cb"
 dependencies = [
  "flate2",
  "gif",
