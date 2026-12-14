@@ -229,9 +229,9 @@ dependencies = [
 
 [[package]]
 name = "ledger_secure_sdk_sys"
-version = "1.18.0"
+version = "1.20.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "36a099f5b979bf5ebe1a507cc5cd123dad6c0bee29ff453c01c5c393580de509"
+checksum = "6bf78deb6f15e40b4a92779980de5cf03935b2a4342ba3920e1ac437316a89e8"
 dependencies = [
  "bindgen",
  "cc",
